@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · TCAE Andalucía: Test Oposición</title>
+<style>body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f}h1{font-size:1.7rem}h2{font-size:1.2rem;margin-top:2rem}nav{font-size:.9rem;margin-bottom:1rem}</style>
+</head>
+<body>
+<nav><a href="./">Inicio</a> · <a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a> · <a href="soporte.html">Soporte</a></nav>
+<h1>Política de privacidad</h1>
+<p>Aplicación: <strong>TCAE Andalucía: Test Oposición</strong> (iPhone, iPad y Mac con chip Apple). Última actualización: 15 de diciembre de 2026.</p>
+
+<h2>Quién es el responsable</h2>
+<p>Desarrollador independiente de la app. Contacto: <a href="mailto:jfloresfont.dev@gmail.com">jfloresfont.dev@gmail.com</a>.</p>
+
+<h2>Resumen</h2>
+<ul>
+<li>No hay cuentas ni registro: no pedimos nombre, correo ni teléfono.</li>
+<li>No hay publicidad, ni seguimiento entre apps o webs, ni herramientas de analítica o de terceros con fines publicitarios.</li>
+<li>Tu progreso (respuestas, exámenes, notas, estadísticas, fecha de examen) se guarda <strong>solo en tu dispositivo</strong>.</li>
+<li>Para descargar el contenido y verificar la compra, la app usa un identificador anónimo de Firebase (Google), descrito abajo.</li>
+<li>Solo si tú pulsas «Informar de un error», se envía a nuestro servidor un informe con los datos que verás en pantalla (ver más abajo).</li>
+</ul>
+
+<h2>Qué datos se tratan</h2>
+<h3>En tu dispositivo</h3>
+<p>Respuestas, resultados, tests guardados, marcas, notas y la fecha de examen opcional se almacenan localmente. No los recibimos. Si borras la app, se borran.</p>
+
+<h3>Identificador anónimo de Firebase</h3>
+<p>Para descargar las preguntas de la versión completa y comprobar que has comprado el paquete, la app inicia una sesión anónima de Firebase Authentication. Esto genera un identificador aleatorio que no está vinculado a tu nombre, correo ni a tu cuenta de Apple. Se usa solo para el funcionamiento del servicio (descargar contenido y asociar la compra verificada a esa instalación). Además, Firebase App Check (App Attest de Apple) comprueba que la petición viene de la app auténtica; esto no identifica a la persona.</p>
+<p>Al comunicarse con los servidores de Firebase (Google), estos pueden recibir de forma técnica tu dirección IP y datos básicos de la petición, como en cualquier conexión a internet. Los servidores se sitúan en la Unión Europea (región eur3).</p>
+
+<h3>Compras</h3>
+<p>La compra se realiza con Apple (compra dentro de la app, pago único, sin suscripción). Apple gestiona el pago y no recibimos tus datos de pago ni tu identidad. Para activar el contenido, la app envía a nuestro servidor el comprobante firmado de la transacción (JWS de StoreKit), que se verifica y se guarda junto al identificador anónimo, con la referencia de la transacción, para evitar usos fraudulentos.</p>
+
+<h3>Informar de un error en una pregunta</h3>
+<p>Si pulsas «Informar de un error» en una pregunta y confirmas el envío, la app guarda un informe en tu dispositivo y lo envía a la base de datos de Firebase (Cloud Firestore, colección <code>question_reports</code>). El informe contiene <strong>solo</strong>:</p>
+<ul>
+<li>el identificador de la pregunta,</li>
+<li>la versión del contenido de preguntas,</li>
+<li>el motivo que elijas de una lista (respuesta incorrecta, enunciado confuso, desactualizada, fuente incorrecta, repetida u otro),</li>
+<li>y, si decides escribirlo, un comentario opcional de hasta 280 caracteres. <strong>No escribas en él datos personales</strong>.</li>
+</ul>
+<p>Nada se envía sin que pulses el botón. El informe no incluye tu nombre, correo, tus respuestas ni tu progreso. Para poder escribirlo, la app usa la misma sesión anónima de Firebase descrita arriba; el identificador anónimo no se guarda dentro del informe, aunque Firebase lo utiliza para autorizar la escritura. Si no hay conexión, el informe espera en tu dispositivo y se reintenta más tarde. Lo usamos únicamente para corregir el contenido. Nadie puede leer los informes desde la app.</p>
+
+<h3>Verificación de la compra en el servidor</h3>
+<p>Al comprar o restaurar, la app envía a una función de nuestro servidor (Firebase, región europe-west1) el comprobante firmado de la transacción. El servidor lo verifica con Apple y guarda: la referencia de la transacción original, el identificador anónimo asociado, el identificador del producto, el entorno (producción o pruebas) y fechas, además de contadores técnicos para limitar abusos. También puede recibir de Apple avisos de reembolso o revocación de la compra para retirar el acceso. No recibimos tu Apple ID, nombre ni datos de pago.</p>
+
+<h2>Qué no hacemos</h2>
+<p>No vendemos datos, no los cedemos con fines publicitarios, no hacemos perfiles ni seguimiento (la app no usa el identificador de publicidad ni solicita permiso de seguimiento).</p>
+
+<h2>Conservación</h2>
+<p>El identificador anónimo y el registro de la compra se conservan mientras sean necesarios para prestar el servicio y atender reclamaciones. Puedes pedir su eliminación escribiendo al correo de contacto; al ser anónimo, necesitaremos que nos ayudes a localizar tu instalación.</p>
+
+<h2>Tus derechos</h2>
+<p>Conforme al RGPD y a la LOPDGDD, puedes ejercer los derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a <a href="mailto:jfloresfont.dev@gmail.com">jfloresfont.dev@gmail.com</a>. También puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>).</p>
+
+<h2>Menores</h2>
+<p>La app está pensada para personas que preparan una oposición y no está dirigida a menores de 14 años.</p>
+
+<h2>Cambios</h2>
+<p>Si esta política cambia, se publicará la nueva versión con su fecha.</p>
+</body>
+</html>
