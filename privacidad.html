@@ -9,7 +9,7 @@
 <body>
 <nav><a href="./">Inicio</a> · <a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a> · <a href="soporte.html">Soporte</a></nav>
 <h1>Política de privacidad</h1>
-<p>Aplicación: <strong>TCAE Andalucía: Test Oposición</strong> (iPhone, iPad y Mac con chip Apple). Última actualización: 15 de diciembre de 2026.</p>
+<p>Aplicación: <strong>TCAE Andalucía: Test Oposición</strong> (iPhone, iPad y Mac con chip Apple). Última actualización: 17 de diciembre de 2026.</p>
 
 <h2>Quién es el responsable</h2>
 <p>Desarrollador independiente de la app. Contacto: <a href="mailto:jfloresfont.dev@gmail.com">jfloresfont.dev@gmail.com</a>.</p>
@@ -21,6 +21,7 @@
 <li>Tu progreso (respuestas, exámenes, notas, estadísticas, fecha de examen) se guarda <strong>solo en tu dispositivo</strong>.</li>
 <li>Para descargar el contenido y verificar la compra, la app usa un identificador anónimo de Firebase (Google), descrito abajo.</li>
 <li>Solo si tú pulsas «Informar de un error», se envía a nuestro servidor un informe con los datos que verás en pantalla (ver más abajo).</li>
+<li>Solo si tú escribes y envías una pregunta propia («Mis preguntas»), se envía a nuestro servidor el texto que has escrito (ver más abajo). Nadie más la ve.</li>
 </ul>
 
 <h2>Qué datos se tratan</h2>
@@ -44,6 +45,16 @@
 </ul>
 <p>Nada se envía sin que pulses el botón. El informe no incluye tu nombre, correo, tus respuestas ni tu progreso. Para poder escribirlo, la app usa la misma sesión anónima de Firebase descrita arriba; el identificador anónimo no se guarda dentro del informe, aunque Firebase lo utiliza para autorizar la escritura. Si no hay conexión, el informe espera en tu dispositivo y se reintenta más tarde. Lo usamos únicamente para corregir el contenido. Nadie puede leer los informes desde la app.</p>
 
+<h3>Preguntas que escribes tú («Mis preguntas»)</h3>
+<p>La app te permite escribir tus propias preguntas de examen. Si pulsas «Enviar», el texto se manda a una función de nuestro servidor (Firebase, región europe-west1) que lo guarda en la base de datos (Cloud Firestore, colección <code>user_questions</code>), separado del contenido de la app. Se guarda <strong>solo</strong>:</p>
+<ul>
+<li>el contenido que escribes: enunciado, cuatro opciones, respuesta correcta, tema y, si quieres, fuente o año,</li>
+<li>el identificador anónimo de Firebase descrito arriba, la fecha de envío y la versión de la app,</li>
+<li>y un estado interno («pendiente de revisión»).</li>
+</ul>
+<p><strong>No escribas datos personales ni pegues textos de exámenes oficiales.</strong> La app y el servidor rechazan enlaces, correos, teléfonos y DNI, pero no pueden detectarlo todo. Estas preguntas son <strong>privadas</strong>: solo las ve la persona que las envió (desde su propia sesión anónima) y el responsable de la app para revisarlas; no se publican ni se muestran a otros usuarios, y no forman parte del contenido ni de la compra. Las copias quedan guardadas en tu dispositivo para que puedas practicarlas; borrarlas allí no las borra del servidor: escríbenos si quieres que las eliminemos.</p>
+<p>Para limitar abusos (máximo de preguntas por día y en total), el servidor guarda contadores técnicos: el número de envíos por identificador anónimo y por día, un total diario, y, para limitar el envío masivo, una huella irreversible (hash) de tu dirección IP mezclada con el día, sin guardar la IP en claro. Estos contadores se borran solos en pocos días. Las preguntas pendientes se borran automáticamente a los 180 días si no se han revisado. Base legal: tu consentimiento al pulsar «Enviar» y nuestro interés legítimo en evitar abusos.</p>
+
 <h3>Verificación de la compra en el servidor</h3>
 <p>Al comprar o restaurar, la app envía a una función de nuestro servidor (Firebase, región europe-west1) el comprobante firmado de la transacción. El servidor lo verifica con Apple y guarda: la referencia de la transacción original, el identificador anónimo asociado, el identificador del producto, el entorno (producción o pruebas) y fechas, además de contadores técnicos para limitar abusos. También puede recibir de Apple avisos de reembolso o revocación de la compra para retirar el acceso. No recibimos tu Apple ID, nombre ni datos de pago.</p>
 
@@ -51,7 +62,7 @@
 <p>No vendemos datos, no los cedemos con fines publicitarios, no hacemos perfiles ni seguimiento (la app no usa el identificador de publicidad ni solicita permiso de seguimiento).</p>
 
 <h2>Conservación</h2>
-<p>El identificador anónimo y el registro de la compra se conservan mientras sean necesarios para prestar el servicio y atender reclamaciones. Puedes pedir su eliminación escribiendo al correo de contacto; al ser anónimo, necesitaremos que nos ayudes a localizar tu instalación.</p>
+<p>Las preguntas que envías se conservan hasta 180 días si no se revisan (y después se borran solas) o hasta que nos pidas eliminarlas. El identificador anónimo y el registro de la compra se conservan mientras sean necesarios para prestar el servicio y atender reclamaciones. Puedes pedir su eliminación escribiendo al correo de contacto; al ser anónimo, necesitaremos que nos ayudes a localizar tu instalación.</p>
 
 <h2>Tus derechos</h2>
 <p>Conforme al RGPD y a la LOPDGDD, puedes ejercer los derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a <a href="mailto:jfloresfont.dev@gmail.com">jfloresfont.dev@gmail.com</a>. También puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>).</p>
